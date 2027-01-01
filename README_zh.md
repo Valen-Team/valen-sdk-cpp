@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="README.md">English</a> · <strong>简体中文</strong><br>
-  <a href="https://github.com/Valen-Team/Valen">Valen 主仓库</a> · <a href="https://valen-team.github.io/zh-Hans/">在线体验</a> · <a href="https://valen-team.github.io/zh-Hans/docs/">文档</a> · <a href="https://huggingface.co/Valen-Team">模型</a>
+  <a href="https://github.com/Valen-Team/Valen">Valen 主仓库</a> · <a href="https://valen-team.github.io/zh-Hans/valen/">在线体验</a> · <a href="https://valen-team.github.io/zh-Hans/valen/docs/">文档</a> · <a href="https://huggingface.co/Valen-Team">模型</a>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ## 完整应用教程
 
-完整业务流程只在[官网 Cookbook](https://valen-team.github.io/zh-Hans/cookbook/)维护：[工单分流](https://valen-team.github.io/zh-Hans/cookbook/ticket-routing/)、[候选项都不对](https://valen-team.github.io/zh-Hans/cookbook/unknown-categories/)、[商品图片筛选](https://valen-team.github.io/zh-Hans/cookbook/product-screening/)、[短视频标注](https://valen-team.github.io/zh-Hans/cookbook/video-tagging/)。代码、样例和实测结果来自同一维护源。本仓库保留 SDK 接口与安装示例；Python/JavaScript SDK 的 `Valen.local` 是 ONNX 路径，GGUF 服务使用其远程 HTTP 客户端。C++ 集成的支持范围以本仓库说明为准。
+完整业务流程只在[官网 Cookbook](https://valen-team.github.io/zh-Hans/valen/cookbook/)维护：[工单分流](https://valen-team.github.io/zh-Hans/valen/cookbook/routing/)、[候选项都不对](https://valen-team.github.io/zh-Hans/valen/cookbook/routing/#unknown)、[商品图片筛选](https://valen-team.github.io/zh-Hans/valen/cookbook/images/#products)、[短视频标注](https://valen-team.github.io/zh-Hans/valen/cookbook/video/)。代码、样例和实测结果来自同一维护源。本仓库保留 SDK 接口与安装示例；Python/JavaScript SDK 的 `Valen.local` 是 ONNX 路径，GGUF 服务使用其远程 HTTP 客户端。C++ 集成的支持范围以本仓库说明为准。
 
 
 ## 准备
@@ -93,4 +93,4 @@ cat examples/request.json | ./build/valen-cpp models/Valen-Decision-1.5-0.8B-ONN
 
 Valen 为 Apache-2.0，见 [LICENSE](LICENSE)。ORT 和 nlohmann/json 为 MIT；tokenizers、MiniJinja 为 Apache-2.0，许可随依赖或源码提供。
 
-用户指南唯一维护在官网：[Documentation](https://valen-team.github.io/zh-Hans/docs/) · [Fine-tuning](https://valen-team.github.io/zh-Hans/docs/valen/training/) · [Probabilities](https://valen-team.github.io/zh-Hans/docs/valen/probabilities/) · [Cookbook](https://valen-team.github.io/zh-Hans/cookbook/).
+用户指南唯一维护在官网：[Documentation](https://valen-team.github.io/zh-Hans/valen/docs/) · [Fine-tuning](https://valen-team.github.io/zh-Hans/valen/docs/training/) · [Probabilities](https://valen-team.github.io/zh-Hans/valen/docs/probabilities/) · [Cookbook](https://valen-team.github.io/zh-Hans/valen/cookbook/).

@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>English</strong> · <a href="README_zh.md">简体中文</a><br>
-  <a href="https://github.com/Valen-Team/Valen">Valen</a> · <a href="https://valen-team.github.io/">Try Valen</a> · <a href="https://valen-team.github.io/docs/">Documentation</a> · <a href="https://huggingface.co/Valen-Team">Models</a>
+  <a href="https://github.com/Valen-Team/Valen">Valen</a> · <a href="https://valen-team.github.io/valen/">Try Valen</a> · <a href="https://valen-team.github.io/valen/docs/">Documentation</a> · <a href="https://huggingface.co/Valen-Team">Models</a>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ The current entry point supports **SystemOne text, FP32 CPU and one request per 
 
 ## Complete application tutorials
 
-Complete workflows are maintained in the [official Cookbook](https://valen-team.github.io/cookbook/): [ticket routing](https://valen-team.github.io/cookbook/ticket-routing/), [when no option fits](https://valen-team.github.io/cookbook/unknown-categories/), [product-image screening](https://valen-team.github.io/cookbook/product-screening/) and [video tagging](https://valen-team.github.io/cookbook/video-tagging/). Code, samples and measured outputs share one source. This repository retains SDK interface and installation examples. In the Python/JavaScript SDKs, `Valen.local` loads ONNX and `Valen.remote` connects to GGUF HTTP services. C++ support remains scoped by this repository's reference.
+Complete workflows are maintained in the [official Cookbook](https://valen-team.github.io/valen/cookbook/): [ticket routing](https://valen-team.github.io/valen/cookbook/routing/), [when no option fits](https://valen-team.github.io/valen/cookbook/routing/#unknown), [product-image screening](https://valen-team.github.io/valen/cookbook/images/#products) and [video tagging](https://valen-team.github.io/valen/cookbook/video/). Code, samples and measured outputs share one source. This repository retains SDK interface and installation examples. In the Python/JavaScript SDKs, `Valen.local` loads ONNX and `Valen.remote` connects to GGUF HTTP services. C++ support remains scoped by this repository's reference.
 
 
 ## Prerequisites
@@ -93,4 +93,4 @@ cat examples/request.json | ./build/valen-cpp models/Valen-Decision-1.5-0.8B-ONN
 
 Valen is Apache-2.0; see [LICENSE](LICENSE). ORT and nlohmann/json are MIT; tokenizers and MiniJinja are Apache-2.0, with licenses distributed with their source or dependencies.
 
-User guides are maintained only on the website: [Documentation](https://valen-team.github.io/docs/) · [Fine-tuning](https://valen-team.github.io/docs/valen/training/) · [Probabilities](https://valen-team.github.io/docs/valen/probabilities/) · [Cookbook](https://valen-team.github.io/cookbook/).
+User guides are maintained only on the website: [Documentation](https://valen-team.github.io/valen/docs/) · [Fine-tuning](https://valen-team.github.io/valen/docs/training/) · [Probabilities](https://valen-team.github.io/valen/docs/probabilities/) · [Cookbook](https://valen-team.github.io/valen/cookbook/).
